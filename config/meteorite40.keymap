@@ -316,7 +316,8 @@
          *
          *   BT接続先（2026-11-15 統一・**左から数えた番号**。BT_SEL は0始まり）
          *     1番目=BT_SEL 0 → iPad mini / 2番目=BT_SEL 1 → iPad Pro
-         *     3番目=BT_SEL 2 → iPhone    / 4番目=BT_SEL 3 → Daylight DC-1
+         *     3番目=BT_SEL 2 → MacBook Neo / 4番目=BT_SEL 3 → Daylight DC-1
+         *       ★2026-11-27 3番目を iPhone から MacBook Neo へ差し替え（og指示・艦隊共通）
          *     5番目=BT_SEL 4 → Mac mini
          *   ★ペアリング実体は各機が個別保持。番号を揃えるには 各プロファイルを選んで CLR で1つずつ消去 →
          *     1番目を選んで iPad mini とペアリング → 2番目… と手作業で順に入れ直す。

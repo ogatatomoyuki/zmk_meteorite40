@@ -13,9 +13,9 @@
 #define RC(row, col) (((row) << 8) + (col))
 #include <input/processors.dtsi>
 
-#define DEFAULT_CPI 800         // トラックボールの感度
+#define DEFAULT_CPI 400         // トラックボールの感度（2026-12-01 og決定で800→400。200刻み）
 #define ROTATION_ANGLE 20       // トラックボールのY軸を回転
-#define SCROLL_THRESHOLD 20     // スクロール1ステップのraw count閾値
+#define SCROLL_THRESHOLD 10     // スクロール1ステップのraw count閾値（CPIに比例させてスクロール速度を据え置く。5刻み）
 
 // Ball Profile 値（enum zmk_ball_profile / zmk.meteorite.BallProfile と一致させること）
 #define BALL_OFF 0
@@ -25,7 +25,7 @@
 #define INVERT_Y 0              // Y軸のスクロールの反転
 
 #define SCALING_MODE 1          // 0: 無効, 1: 有効
-#define POINTER_PROFILE 0       // 0: 標準, 1: 安定, 2: 軽快, 3: ワイド
+#define POINTER_PROFILE 0       // 0: 標準, 1: 安定, 2: 軽快, 3: Custom ※CUSTOM_CONFIG=y では読まれない
 #define SCROLL_SCALING_MODE 0   // 0: Linear, 1: Adaptive
 #define OS_MODE_DEFAULT 0       // 0: Win, 1: Mac
 
